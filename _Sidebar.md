@@ -1,1 +1,2 @@
 - [Effective Java 3e](https://github.com/WordyWeedyHiker/WordyWeedyHiker.github.io/wiki/Effective-Java-3e)
+  - [10장. 예외](https://github.com/WordyWeedyHiker/WordyWeedyHiker.github.io/wiki/EJ3E:-10%EC%9E%A5-%EC%98%88%EC%99%B8) 
