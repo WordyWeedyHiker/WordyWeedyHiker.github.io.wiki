@@ -1,1 +1,1 @@
-.
+- [Effective Java 3e](https://github.com/WordyWeedyHiker/WordyWeedyHiker.github.io/wiki/Effective-Java-3e)
