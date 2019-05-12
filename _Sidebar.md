@@ -1,1 +1,1 @@
-- Effective Java
+- Effective Java 3e
